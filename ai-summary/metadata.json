@@ -1,0 +1,5 @@
+{
+  "name": "AI-Summary",
+  "description": "An intelligent content analysis platform to summarize and chat with PDF documents and videos using Google's Gemini generative AI. It features an interactive Q&A, content refinement, and a clean 'Ink & Paper' interface with light and dark modes.",
+  "requestFramePermissions": []
+}
